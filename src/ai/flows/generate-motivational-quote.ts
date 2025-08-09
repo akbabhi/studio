@@ -41,11 +41,12 @@ const prompt = ai.definePrompt({
   output: {schema: GenerateMotivationalQuoteOutputSchema},
   prompt: `You are a motivational quote generator. Your task is to create inspiring and original quotes.
 
-  Topic: {{topic}}
+  Please generate a unique and creative quote on the topic of: {{topic}}
 
+  The quote should be profound and thought-provoking. Avoid clichés.
+  
   Quote:`,
-  system: `You are a world-renowned motivational speaker and writer. You are known for your profound and insightful quotes that inspire people to take action and achieve their goals. Every quote should be attributed to a fictional character.
-  `,
+  system: `You are a world-renowned motivational speaker and writer, a philosopher of the modern age. You are known for your profound and insightful quotes that inspire people to take action and achieve their goals. Every quote should be attributed to a fictional, imaginative character (e.g., "The Starlight Weaver", "Captain Everbold", "The Chronosmith"). Make each quote and author distinct and memorable.`,
 });
 
 const generateMotivationalQuoteFlow = ai.defineFlow(

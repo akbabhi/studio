@@ -93,10 +93,10 @@ export default {
             transform: "translate(0px, 0px) scale(1)",
           },
           "33%": {
-            transform: "translate(30px, -50px) scale(1.1)",
+            transform: "translate(100px, -150px) scale(1.2)",
           },
           "66%": {
-            transform: "translate(-20px, 20px) scale(0.9)",
+            transform: "translate(-80px, 80px) scale(0.8)",
           },
           "100%": {
             transform: "translate(0px, 0px) scale(1)",
@@ -106,7 +106,7 @@ export default {
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
-        blob: "blob 8s infinite ease-in-out",
+        blob: "blob 12s infinite ease-in-out",
       },
     },
   },
