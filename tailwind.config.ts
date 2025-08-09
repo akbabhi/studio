@@ -89,24 +89,24 @@ export default {
           },
         },
         blob: {
-          "0%": {
-            transform: "translate(0px, 0px) scale(1)",
+          '0%': {
+            transform: 'translate(0px, 0px) scale(1)',
           },
-          "33%": {
-            transform: "translate(100px, -150px) scale(1.2)",
+          '33%': {
+            transform: 'translate(var(--tw-translate-x), var(--tw-translate-y)) scale(var(--tw-scale-x))',
           },
-          "66%": {
-            transform: "translate(-80px, 80px) scale(0.8)",
+          '66%': {
+            transform: 'translate(calc(var(--tw-translate-x) / 2), calc(var(--tw-translate-y) / 2)) scale(calc(var(--tw-scale-x) / 1.1))',
           },
-          "100%": {
-            transform: "translate(0px, 0px) scale(1)",
+          '100%': {
+            transform: 'translate(0px, 0px) scale(1)',
           },
         },
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
-        blob: "blob 12s infinite ease-in-out",
+        blob: 'blob 20s infinite ease-in-out',
       },
     },
   },
